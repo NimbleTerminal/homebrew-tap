@@ -4,25 +4,25 @@ cask "ntrecord" do
     depends_on macos: :ventura
   end
 
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      sha256 "6cf7446d9b714bfabd1e28632aeceea8db8f6c7e3930ab698bc8ce10c5158059"
+      sha256 "83764c895da6d45523559569478ede51cff1b24a2b7d54b17e3e5209ef5e5a5b"
       url "https://github.com/NimbleTerminal/ntrecord/releases/download/v#{version}/ntrecord_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "93703adec24a6edf656ec024db480f0e2b78c37f277a2fc319b410fd25b539bf"
+      sha256 "09134ff9e7520c2400bce82da72f23fc01bad92b06ba8c8a200e431956164584"
       url "https://github.com/NimbleTerminal/ntrecord/releases/download/v#{version}/ntrecord_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "cb982892a4723662471c65a3c39588463fb84f37e1de70ab8fc49350f0819520"
+      sha256 "84bdcdf8101309a1e467fd18315e5c7f5950d9fe3f73a6f7e4dcb22d9463e2f7"
       url "https://github.com/NimbleTerminal/ntrecord/releases/download/v#{version}/ntrecord_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "69f4da288202f38727bce4c190b9d16f792376662304cdeacbfef4e7422fc45b"
+      sha256 "6eddea2de39636d725a9c0c25f39aaf32e26e2712a84582fe17afd9260bd5dd7"
       url "https://github.com/NimbleTerminal/ntrecord/releases/download/v#{version}/ntrecord_#{version}_linux_amd64.tar.gz"
     end
   end
